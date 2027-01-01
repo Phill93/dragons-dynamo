@@ -6,7 +6,7 @@ hash = "4db7283f00f3f9c4dcb2b92c4d88f4dd89eeedee0238f9da2cb69e1f07c16ae6"
 
 [[files]]
 file = "README.md"
-hash = "3ececcd1cd4cd098b4e2aea0e42cdb667c503af04d1a85541487722d0aa9a13e"
+hash = "98ee2e70924a4b84936cbd28f71199e4ee3825dcc368c9747917e645334134cc"
 
 [[files]]
 file = "mods/ae2.pw.toml"
@@ -266,6 +266,11 @@ metafile = true
 [[files]]
 file = "mods/searchables.pw.toml"
 hash = "ce9ddada6ffd55a512149cc474c6a453281a997a5fdf1b7b4a2cc73f875e704a"
+metafile = true
+
+[[files]]
+file = "mods/small-ships.pw.toml"
+hash = "921d02a072ec9644b1557eece1a090f0be59fae479e652b1ba9c5cd16afba8f7"
 metafile = true
 
 [[files]]
