@@ -114,11 +114,6 @@ hash = "3ffe20d3575cf68b5207b3cfaefc9a064cb0df4bd06df87051224c9d3f9246b2"
 metafile = true
 
 [[files]]
-file = "mods/create-infinite-railways.pw.toml"
-hash = "f82644ee36bea1e229da32fd94333fe5fb27b54c6a97c7acab89e603983c8a33"
-metafile = true
-
-[[files]]
 file = "mods/create-new-age.pw.toml"
 hash = "39499039e11a6e0f50542d80af94c172342fdb686f3a59d5ee4457d978a54e75"
 metafile = true
