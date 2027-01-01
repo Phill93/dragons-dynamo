@@ -2,17 +2,17 @@
 
 > **Create-Focused Minecraft Modpack** — Dampf, Zahnräder, Drachen.
 
-![Minecraft](https://img.shields.io/badge/Minecraft-1.20.1-brown?style=flat-square&logo=minecraft)
-![Forge](https://img.shields.io/badge/Forge-47.4.20-orange?style=flat-square)
-![Mods](https://img.shields.io/badge/Mods-38-green?style=flat-square)
+![Minecraft](https://img.shields.io/badge/Minecraft-1.21.1-brown?style=flat-square&logo=minecraft)
+![NeoForge](https://img.shields.io/badge/NeoForge-21.1.207-orange?style=flat-square)
+![Mods](https://img.shields.io/badge/Mods-53-green?style=flat-square)
 ![Packwiz](https://img.shields.io/badge/Packwiz-✓-blue?style=flat-square)
-![Version](https://img.shields.io/badge/Version-1.3.0-purple?style=flat-square)
+![Version](https://img.shields.io/badge/Version-2.0.0-purple?style=flat-square)
 
 ---
 
 ## 📖 Über den Pack
 
-Dragons Dynamo ist ein fokussierter Create-Modpack — nicht überfrachtet, aber mit allem was das Herz begehrt. Vom ersten Wasserrad bis zur vollautomatischen Fabrik, von epischen Eisenbahnen bis hin zu fein dekorierten Drachenhöhlen.
+Dragons Dynamo ist ein fokussierter Create-Modpack — nicht überfrachtet, aber mit allem was das Herz begehrt. Vom ersten Wasserrad bis zur vollautomatischen Fabrik, von epischen Eisenbahnen bis zum eigenen Luftschiff, von fein dekorierten Drachenhöhlen bis zur AE2-Megabase.
 
 **Philosophie:** Create als Kern, sorgfältig ausgewählte Addons, keine Bloat-Mods.
 
@@ -31,14 +31,9 @@ cd dragons-dynamo
 packwiz pull
 ```
 
-### Modrinth
+### Modrinth / mrpack
 
-Direkt über die `.mrpack` Dateien installieren:
-
-- [Dragons Dynamo 1.3.0](Dragons%20Dynamo-1.3.0.mrpack)
-- [Dragons Dynamo 1.2.0](Dragons%20Dynamo-1.2.0.mrpack)
-- [Dragons Dynamo 1.1.0](Dragons%20Dynamo-1.1.0.mrpack)
-- [Dragons Dynamo 1.0.0](Dragons%20Dynamo-1.0.0.mrpack)
+Aktuelle Build-Datei: [`latest.mrpack`](latest.mrpack) — wird bei jedem Push auf `default` automatisch neu gebaut und in den GitHub-Actions-Artefakten vorgehalten.
 
 ### Manuell
 
@@ -46,25 +41,101 @@ Direkt über die `.mrpack` Dateien installieren:
 
 ---
 
-## 📦 Modliste (38 Mods)
+## 🗺️ Progression — Vom Anfang bis zum Endgame
+
+Der Pack ist als Reise konzipiert: Jede Phase baut auf der vorherigen auf. Es gibt kein "richtig" oder "falsch" — aber diese Reihenfolge macht am meisten Spaß.
+
+### Phase 1 — Ankunft 🏕️
+
+*Ziel: Nahrung, Basis, erste Create-Basics*
+
+- Holz & Stein sammeln, erste Werkzeuge
+- **Farmer's Delight:** Kochtopf & Farmen — gute Nahrung ist überlebenswichtig
+- **Supplementaries:** erste Deko, Schilder, Fässer für die Basis
+- Erste **Create**-Steps: Wasserrad, Handkurbel, Förderbänder, mechanische Arme
+- **GuideMe** folgt den Create-Recipes — gute Starthilfe
+
+### Phase 2 — Dampf & Automation ⚙️
+
+*Ziel: Erste automatische Farmen, erste Züge*
+
+- Energie: **Create: New Age** (Elektrizität) oder **Create: Diesel Generators** ( Diesel-Notstrom)
+- Automatische Farmen (Weizen, Zucker, Eisen) mit Create-Maschinen
+- Erste Bahnstrecke mit **Create: Steam 'n' Rails** — Lokomotive + Signale
+- **Jade** zeigt, was du anschaust — nützlich zum Debuggen
+- **Xaero's Minimap/World Map** für die Orientierung
+
+### Phase 3 — Expansion 🏭
+
+*Ziel: Großindustrie, Storage, Spezialisierte Fabriken*
+
+- **AE2:** ME-Netzwerke für digitales Storage — Schluss mit Kisten-Wildwuchs
+- Bahn-Netzwerk ausbauen: **Infinite Railways** + **Tracks** für kontinentüberspannende Linien
+- Lebensmittel-Industrie: **Central Kitchen** (verarbeitung) + **Create: Husbandry** (Tier-Farmen als Rohstoffquelle)
+- **Create Enchantment Industry:** XP-Automatisierung
+- **Create: Stuff 'N Additions:** Werkzeuge & Attachments für die eigene Ausrüstung
+
+### Phase 4 — Luft & Welt ✈️
+
+*Ziel: Luftschiffe, Weltkarte erobern, Fernreise*
+
+- **Create: Aeronautics:** erstes Luftschiff bauen — mit **Stabilized** für stabile Sub-Konstruktionen
+- **Flight Control:** Navigation & Autopilot für die Flotte
+- **Power Loader:** Chunk-Loading im Create-Stil — Fabriken laufen weiter, wenn du weg bist
+- **Waystones:** Schnellreise-Netzwerk über die ganze Welt
+- **Copycats+ & Design n' Decor:** die Basis zum Schmuckstück machen
+
+### Phase 5 — Endgame 🐲
+
+*Ziel: Alles automatisiert, du fliegst nur noch rum*
+
+- AE2-Megabase: jede Ressource automatisch eingebunden
+- Vollautomatisierte Fabriken für alle Basistypen
+- Luftschiff-Flotte + kontinentüberspannendes Bahn-Netzwerk
+- Traum-Projekt: Drachenhöhle, Dampfpunk-Stadt oder deine eigene Megabase
+- **WorldEdit** für die letzten Schliffe
+
+---
+
+## 📦 Modliste (53 Mods + 6 Libraries)
 
 ### ⚙️ Create Core
 
 | Mod | Beschreibung |
 |-----|-------------|
 | **Create** | Das Herzstück — Zahnräder, Kontraptionen, Automatisierung |
+| **Create: Dragons Plus** | Eigenes Addon des Packs — Drachen-Tech |
 | **Create Deco** | Zusätzliche dekorative Blöcke und Teile |
 | **Create: New Age** | Elektrizität, Generatoren, Energie-Integration |
 | **Create: Steam 'n' Rails** | Erweitertes Eisenbahn-System mit neuen Schienen und Lokomotiven |
 | **Create Enchantment Industry** | Automatisches Verzaubern mit Liquid Experience |
 | **Create Addition** | Zusätzliche Create-Blöcke und Maschinen |
 
+### 🚂 Create Addons
+
+| Mod | Beschreibung |
+|-----|-------------|
+| **Create: Central Kitchen** | Food-Verarbeitung als Industrie |
+| **Create: Dreams & Desires** | Deko & Zufallskram (BETA) |
+| **Create: Design n' Decor** | Deko-Blöcke im Create-Stil |
+| **Create: Copycats+** | Kopiert andere Blöcke als Create-Teile |
+| **Create: Connected** | QoL-Blöcke, einzeln abschaltbar |
+| **Create: Infinite Railways** | Unendliche Bahn-Netze |
+| **Create: Flight Control** | Navigation & Autopilot für Contraptionen |
+| **Create: Aeronautics** | Luftschiffe bauen und fliegen |
+| **Create: Stabilized** | Stabilizer Bearing für sub-Konstruktionen (Luftschiff-Basics) |
+| **Create: Tracks** | tracks-Verwaltung für Bahnen |
+| **Create: Diesel Generators** | Diesel-Stromerzeugung |
+| **Create: Stuff 'N Additions** | Werkzeuge, Attachments, Ausrüstung |
+| **Create: Husbandry** | Tiere als Rohstoffquelle (Leder, Milch, Wolle, Muck) |
+| **Create: Bits 'n Bobs** | Kleine Components & Extras |
+| **Create: Power Loader** | Chunk Loader im Create-Stil |
+
 ### 🔬 Tech & Crafting
 
 | Mod | Beschreibung |
 |-----|-------------|
 | **Applied Energistics 2** | Digitales Storage-System, ME-Netzwerke |
-| **Tinkers' Construct** | Custom Waffen und Werkzeuge schmelzen & gießen |
 | **Farmer's Delight** | Erweitertes Kochen, Farming, neue Rezepte |
 
 ### 🏠 Dekoration
@@ -86,22 +157,25 @@ Direkt über die `.mrpack` Dateien installieren:
 
 | Mod | Beschreibung |
 |-----|-------------|
+| **Waystones** | Schnellreise-Netzwerk |
 | **WorldEdit** | In-Game Map Editor — Selections, `//set`, Schematics, Brushes |
 | **Jade** | Block- und Entity-Info im HUD |
+| **JEI** | Recipe-Viewer |
 | **Mouse Tweaks** | Verbessertes Inventar-Maus-Scrollen |
 | **AppleSkin** | Hunger- und Sättigungsanzeige |
 | **Controlling** | Keybind-Konflikte finden |
 | **Searchables** | Suche in mehr Inventaren |
-| **Inventory Sorter** | Automatisches Sortieren von Inventaren mit konfigurierbarer Reihenfolge |
+| **Inventory Essentials** | Automatisches Sortieren von Inventaren |
 | **GuideMe** | Interaktive Anleitung für Create |
 | **Xaero's Minimap** | Minimap in der Ecke |
 | **Xaero's World Map** | Vollbild-Weltkarte |
+| **BlueMap** | Web-Karte der Welt |
 
 ### ⚡ Performance
 
 | Mod | Beschreibung |
 |-----|-------------|
-| **Embeddium** | Forge-Port von Sodium — massiver FPS-Boost |
+| **Embeddium** | NeoForge-Port von Sodium — massiver FPS-Boost |
 | **Entity Culling** | Unsichtbare Entities nicht rendern |
 
 ### 🌿 Atmosphäre
@@ -115,10 +189,14 @@ Direkt über die `.mrpack` Dateien installieren:
 
 | Mod | Benötigt von |
 |-----|-------------|
-| **Mantle** | Tinkers' Construct |
+| **Balm** | Supplementaries |
 | **Moonlight Lib** | Diverse Mods |
-| **CreativeCore** | Create Addition |
-| **Amendments** | Supplementaries |
+| **GuideMe** | Create-Anleitungen |
+| **Mez** | Config-Library |
+| **Struts** | Bits 'n Bobs |
+| **Azimuth API** | Bits 'n Bobs |
+
+*6 Libraries — 53 eigentliche Mods (59 total).*
 
 ---
 
@@ -147,8 +225,8 @@ Max Moving Parts: 2048
 ## 🗺️ Spielideen
 
 1. **Drachenhöhle bauen** — Macaw's Roofs + Supplementaries + Create Beleuchtung
-2. **Transkontinentale Eisenbahn** — Steam 'n' Rails mit Signalen und Haltestellen
-3. **Vollautomatische Tinkers-Anlage** — Create + Tinkers' Construct Integration
+2. **Transkontinentale Eisenbahn** — Steam 'n' Rails + Infinite Railways mit Signalen und Haltestellen
+3. **Luftschiff-Flotte** — Aeronautics + Stabilized + Flight Control
 4. **AE2 Megabase** — Create-gesteuerte Item- und Fluid-Einspeisung
 5. **Dampfpunk-Stadt** — Create Deco + Macaw's Suite + Sound Physics
 
@@ -157,13 +235,20 @@ Max Moving Parts: 2048
 ## 🔧 Technik
 
 - **Format:** [packwiz](https://packwiz.infra.link/)
-- **Loader:** Forge 47.4.20
-- **Minecraft:** 1.20.1
+- **Loader:** NeoForge 21.1.207
+- **Minecraft:** 1.21.1
 - **Plattform:** Java
 
 ---
 
 ## 📝 Changelog
+
+### v2.0.0
+- **Update auf Minecraft 1.21.1 / NeoForge** (Loader-Wechsel von Forge)
+- 17 neue Mods: Central Kitchen, Dreams & Desires, Design n' Decor, Copycats+, Connected, Infinite Railways, Flight Control, Aeronautics, Stabilized, Tracks, Diesel Generators, Stuff 'N Additions, Husbandry, Bits 'n Bobs, Power Loader, Waystones
+- Dependencies: Struts, Azimuth API, Railways Untold, Sable, JEI
+- Entfernt: Tinkers' Construct, Mantle, CreativeCore (kein 1.21.1), Big Cannons
+- Progression-Guide ergänzt
 
 ### v1.3.0
 - WorldEdit hinzugefügt (CurseForge)
