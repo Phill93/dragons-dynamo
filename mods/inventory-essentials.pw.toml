@@ -1,13 +1,13 @@
 name = "Inventory Essentials"
-filename = "inventoryessentials-forge-1.20.1-8.2.18.jar"
+filename = "inventoryessentials-neoforge-1.21.1-21.1.20.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/Boon8xwi/versions/lymlfcUI/inventoryessentials-forge-1.20.1-8.2.18.jar"
+url = "https://cdn.modrinth.com/data/Boon8xwi/versions/B2gBjJSj/inventoryessentials-neoforge-1.21.1-21.1.20.jar"
 hash-format = "sha512"
-hash = "e2f96fe07bed3576aced533487f0c88dfe5b24b2f22841caff558cb69d7b5a0da1f1fe61da382fa49daf8ce8d098a440328f2e5cb7c1ffab1871bb0b949cf030"
+hash = "70687fe3abd640cd6f9145e107b58b1b11a94c2cbb67cd8e5aa9a924b33e9532fe8bd6a47026250d65f379c89202a67eb32ab74105cc717b70871a0481925a9c"
 
 [update]
 [update.modrinth]
 mod-id = "Boon8xwi"
-version = "lymlfcUI"
+version = "B2gBjJSj"
