@@ -158,6 +158,7 @@ Der Pack ist als Reise konzipiert: Jede Phase baut auf der vorherigen auf. Es gi
 | Mod | Beschreibung |
 |-----|-------------|
 | **Waystones** | Schnellreise-Netzwerk |
+| **Small Ships** | Baubare, vanilla-freundliche Schiffe |
 | **WorldEdit** | In-Game Map Editor — Selections, `//set`, Schematics, Brushes |
 | **Jade** | Block- und Entity-Info im HUD |
 | **JEI** | Recipe-Viewer |
