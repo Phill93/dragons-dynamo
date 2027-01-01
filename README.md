@@ -246,7 +246,8 @@ Max Moving Parts: 2048
 
 ### v2.0.0
 - **Update auf Minecraft 1.21.1 / NeoForge** (Loader-Wechsel von Forge)
-- 17 neue Mods: Central Kitchen, Dreams & Desires, Design n' Decor, Copycats+, Connected, Infinite Railways, Flight Control, Aeronautics, Stabilized, Tracks, Diesel Generators, Stuff 'N Additions, Husbandry, Bits 'n Bobs, Power Loader, Waystones
+- **18 neue Mods:** Central Kitchen, Dreams & Desires, Design n' Decor, Copycats+, Connected, Infinite Railways, Flight Control, Aeronautics, Stabilized, Tracks, Diesel Generators, Stuff 'N Additions, Husbandry, Bits 'n Bobs, Power Loader, Waystones, When Dungeons Arise, Small Ships
+- **Small Ships:** Baubare, vanilla-freundliche Schiffe für Seefahrt-Abwechslung
 - Dependencies: Struts, Azimuth API, Railways Untold, Sable, JEI
 - Entfernt: Tinkers' Construct, Mantle, CreativeCore (kein 1.21.1), Big Cannons
 - Progression-Guide ergänzt
