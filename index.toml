@@ -114,11 +114,6 @@ hash = "3ffe20d3575cf68b5207b3cfaefc9a064cb0df4bd06df87051224c9d3f9246b2"
 metafile = true
 
 [[files]]
-file = "mods/create-infinite-railways.pw.toml"
-hash = "f82644ee36bea1e229da32fd94333fe5fb27b54c6a97c7acab89e603983c8a33"
-metafile = true
-
-[[files]]
 file = "mods/create-new-age.pw.toml"
 hash = "39499039e11a6e0f50542d80af94c172342fdb686f3a59d5ee4457d978a54e75"
 metafile = true
@@ -256,11 +251,6 @@ metafile = true
 [[files]]
 file = "mods/mouse-tweaks.pw.toml"
 hash = "6bc414cc0f2d4c078fe83f384d786343f701f371d657c5279b5b0df1595804bd"
-metafile = true
-
-[[files]]
-file = "mods/railways-untold.pw.toml"
-hash = "219a3f10bd28afdacd61638da2eb491b4143fc354953173433ef59dcbb9a81ef"
 metafile = true
 
 [[files]]
