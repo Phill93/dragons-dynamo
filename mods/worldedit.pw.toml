@@ -1,13 +1,13 @@
 name = "WorldEdit"
-filename = "worldedit-mod-7.2.15.jar"
+filename = "worldedit-mod-7.3.8.jar"
 side = "both"
 
 [download]
+url = "https://cdn.modrinth.com/data/1u6JkXh5/versions/WTAFvuRx/worldedit-mod-7.3.8.jar"
 hash-format = "sha512"
-hash = "2c41dcd9a622f948ed5409eecc485018fbf274945bdd1a9c0fdf4c4954f9a47dc311e6e0f9e445180d8b771e4a40947533d67bd66feb4ab8c8f87c2880dba7ef"
-mode = "metadata:curseforge"
+hash = "e039492df0b486e7ce76d0eaf8cb11eadad2e78220600b8498ab8eef4642a29e310a6bcb4378257553b3639c6d0bc1ebf0f73df3a7a677c6af6baf86716b0bc7"
 
 [update]
-[update.curseforge]
-file-id = 4586218
-project-id = 225608
+[update.modrinth]
+mod-id = "1u6JkXh5"
+version = "WTAFvuRx"
